@@ -1,11 +1,7 @@
-void search(Node* root,int val){
-        if(root==NULL)
-        return ;
+int countNodes(Node* root){
+    //     if(root==NULL){
+    //         return -1;
+    //     }
 
-        
-
-        search(root->left);
-        search(root->right);
-        if(root->data==val)
-        sVal = val;
-    }
+    //     return 1 + countNodes(root->left) + countNodes(root->right);
+    // }
