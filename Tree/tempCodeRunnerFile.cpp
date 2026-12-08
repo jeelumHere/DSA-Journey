@@ -1,14 +1,11 @@
-Node* insertNode(vector<int>& preorder) {
-        id++;
+void search(Node* root,int val){
+        if(root==NULL)
+        return ;
 
-        if(preorder[id] == -1) {
-            return NULL;
-        }
+        
 
-        Node* root = new Node(preorder[id]);
-
-        root->left = insertNode(preorder);
-        root->right = insertNode(preorder);
-
-        return root;
+        search(root->left);
+        search(root->right);
+        if(root->data==val)
+        sVal = val;
     }
